@@ -2,9 +2,6 @@
 # https://github.com/github/gitignore/blob/main/WordPress.gitignore
 
 # Core
-#
-# Note: if you want to stage/commit WP core files
-# you can delete this whole section/until Configuration.
 /wp-admin/
 /wp-content/index.php
 /wp-content/languages
@@ -29,20 +26,20 @@ wp-config.php
 # Uploads
 /wp-content/uploads/
 
+# AI1WM backups (All-in-One WP Migration)
+/wp-content/ai1wm-backups/
+
 # Log files
 *.log
 
 # htaccess
 /.htaccess
 
+# Ignore node_modules in theme
+/wp-content/themes/equiteq/node_modules/
+
 # All plugins
-#
-# Note: If you wish to whitelist plugins,
-# uncomment the next line
 #/wp-content/plugins
 
 # All themes
-#
-# Note: If you wish to whitelist themes,
-# uncomment the next line
 #/wp-content/themes

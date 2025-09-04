@@ -1,0 +1,19 @@
+{
+  "name": "equiteq",
+  "version": "1.0.0",
+  "description": "",
+  "isProduction": false,
+  "buildTimestamp": "2025-09-04T00:08:50.806Z",
+  "assets": {
+    "main.css": "css/build/main.min.a6b052257f92b5b1d6f8.css",
+    "main.js": "js/build/app.min.a6b052257f92b5b1d6f8.js",
+    "images/icon_slideshare.png": "images/icon_slideshare.png",
+    "images/icon_twitter.png": "images/icon_twitter.png",
+    "images/arrow-up.png": "images/arrow-up.png",
+    "images/icon_youtube.png": "images/icon_youtube.png",
+    "images/icon_linkedin.png": "images/icon_linkedin.png",
+    "images/arrow-left.png": "images/arrow-left.png",
+    "main.min.css.map": "css/build/main.min.a6b052257f92b5b1d6f8.css.map",
+    "app.min.js.map": "js/build/app.min.a6b052257f92b5b1d6f8.js.map"
+  }
+}
